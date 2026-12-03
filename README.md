@@ -15,7 +15,7 @@ A low-cost irrigation controller that waters based on soil moisture instead of a
 
 ## Skills
 
-Python (including pandas and scikit-learn), JavaScript, HTML and CSS. I'm a junior TA in the NCSSM Fab Lab, where I do 3D printing, laser cutting and electronics, and I'm still learning CAD.
+Python (including pandas and scikit-learn), JavaScript, HTML and CSS. I was a junior TA in the NCSSM Fab Lab this fall, where I did 3D printing, laser cutting and electronics, and I'm still learning CAD.
 
 ## Contact
 

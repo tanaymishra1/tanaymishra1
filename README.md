@@ -9,6 +9,10 @@ I'm a junior at NCSSM (North Carolina School of Science and Mathematics) and I w
 - [Engineering Trade-Off Simulator](https://github.com/tanaymishra1/engineering-tradeoff-simulator): the Python command-line version, which is where the idea started. Both are on v2.0 now, with the same scoring and tests that run on every push.
 - GalaXiuZ: my first website, a concept site for an all-in-one platform covering learning, entertainment and more. I'm rebuilding it from scratch, and the code is private.
 
+## Open source
+
+- Fixed a documentation error in [pyet](https://github.com/pyet-org/pyet), a Python library for estimating how much water plants lose. The documented formula for its Hargreaves method didn't match the code. I found it while checking my rain-skip estimate, and the fix was merged ([PR #104](https://github.com/pyet-org/pyet/pull/104)).
+
 ## What I'm working on
 
 - [study-tilt-cube](https://github.com/tanaymishra1/study-tilt-cube) (work in progress): a cube for my desk that tracks what I'm doing by which face is up, using an ESP32 and an MPU6050 accelerometer in MicroPython. Right now I'm on milestone 1, reading the sensor and telling which face is up.

@@ -9,9 +9,10 @@ I'm a junior at NCSSM (North Carolina School of Science and Mathematics) and I w
 - [Engineering Trade-Off Simulator](https://github.com/tanaymishra1/engineering-tradeoff-simulator): the Python command-line version, which is where the idea started. Both are on v2.0 now, with the same scoring and tests that run on every push.
 - GalaXiuZ: my first website, a concept site for an all-in-one platform covering learning, entertainment and more. I'm rebuilding it from scratch, and the code is private.
 
-## What's next
+## What I'm working on
 
-A low-cost irrigation controller that waters based on soil moisture instead of a timer. I'm aiming for a working bench prototype in January 2027 and a test on a real garden by May.
+- [study-tilt-cube](https://github.com/tanaymishra1/study-tilt-cube) (work in progress): a cube for my desk that tracks what I'm doing by which face is up, using an ESP32 and an MPU6050 accelerometer in MicroPython. Right now I'm on milestone 1, reading the sensor and telling which face is up.
+- A soil moisture sensor check for rain-skip, to test the simulation's water loss estimate on a real lawn.
 
 ## Skills
 

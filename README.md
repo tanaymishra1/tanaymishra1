@@ -12,6 +12,7 @@ I'm a junior at NCSSM (North Carolina School of Science and Mathematics) and I w
 ## Open source
 
 - Fixed a documentation error in [pyet](https://github.com/pyet-org/pyet), a Python library for estimating how much water plants lose. The documented formula for its Hargreaves method didn't match the code. I found it while checking my rain-skip estimate, and the fix was merged ([PR #104](https://github.com/pyet-org/pyet/pull/104)).
+- Added millisievert and microsievert units to [hepunits](https://github.com/scikit-hep/hepunits), a units library from Scikit-HEP, the Python tools used in particle physics. Gray (absorbed dose) had prefixed versions but sievert (dose equivalent) didn't, so I opened an issue and then a pull request with tests, which was merged ([PR #359](https://github.com/scikit-hep/hepunits/pull/359)).
 
 ## What I'm working on
 

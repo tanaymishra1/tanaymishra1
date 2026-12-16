@@ -15,6 +15,7 @@ I'm a junior at NCSSM (North Carolina School of Science and Mathematics) and I w
 
 ## What I'm working on
 
+- Building my own low-cost magnetic cloud chamber, where charged particles from radiation leave visible tracks in alcohol vapor, and a magnet bends the tracks so they can be measured.
 - [study-tilt-cube](https://github.com/tanaymishra1/study-tilt-cube) (paused): a cube for my desk that tracks what I'm doing by which face is up, using an ESP32 and an MPU6050 accelerometer in MicroPython. I paused it at milestone 1, reading the sensor and telling which face is up, and plan to come back to it.
 - A soil moisture sensor check for rain-skip, to test the simulation's water loss estimate on a real lawn.
 
